@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">visiting card</string>
+    <string name="title_dsce">DSCE</string>
+    <string name="logo_description">DSCE logo</string>
+    <string name="hint_name">Name</string>
+    <string name="person_name">Prathmesh Pandey</string>
+    <string name="hint_job_title">Job title</string>
+    <string name="job_title">SDE</string>
+    <string name="hint_phone">Phone number</string>
+    <string name="phone_number">9065386222</string>
+    <string name="hint_address">Address</string>
+    <string name="address">Bangalore</string>
+    <string name="hint_email">Email address</string>
+    <string name="email_address">2004pandeyprathmesh@gmail.com</string>
+</resources>
